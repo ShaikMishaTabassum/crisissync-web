@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { BrandMark } from "@/src/components/ui/BrandMark";
-import { Button } from "@/src/components/ui/Button";
+import { BrandMark } from "@/components/ui/BrandMark";
+import { Button } from "@/components/ui/Button";
 
 const navLinks = [
   { label: "Problem", href: "#problem" },

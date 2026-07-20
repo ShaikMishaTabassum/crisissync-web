@@ -1,9 +1,9 @@
-import { BodyText } from "@/src/components/ui/BodyText";
-import { GlassCard } from "@/src/components/ui/GlassCard";
-import { Section } from "@/src/components/ui/Section";
-import { SectionHeader } from "@/src/components/ui/SectionHeader";
-import { SectionStack } from "@/src/components/ui/SectionStack";
-import { StatValue } from "@/src/components/ui/StatValue";
+import { BodyText } from "@/components/ui/BodyText";
+import { GlassCard } from "@/components/ui/GlassCard";
+import { Section } from "@/components/ui/Section";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SectionStack } from "@/components/ui/SectionStack";
+import { StatValue } from "@/components/ui/StatValue";
 
 const painPoints = [
   {

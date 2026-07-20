@@ -1,11 +1,11 @@
-import { GlowDot } from "@/src/components/ui/GlowDot";
-import { GlassCard } from "@/src/components/ui/GlassCard";
-import { GlassPanel } from "@/src/components/ui/GlassPanel";
-import { PillBadge } from "@/src/components/ui/PillBadge";
-import { Section } from "@/src/components/ui/Section";
-import { SectionHeader } from "@/src/components/ui/SectionHeader";
-import { SectionStack } from "@/src/components/ui/SectionStack";
-import { StatValue } from "@/src/components/ui/StatValue";
+import { GlowDot } from "@/components/ui/GlowDot";
+import { GlassCard } from "@/components/ui/GlassCard";
+import { GlassPanel } from "@/components/ui/GlassPanel";
+import { PillBadge } from "@/components/ui/PillBadge";
+import { Section } from "@/components/ui/Section";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SectionStack } from "@/components/ui/SectionStack";
+import { StatValue } from "@/components/ui/StatValue";
 
 const dashboardPanels = [
   { label: "Active Zones", value: "12", status: "Monitoring" },

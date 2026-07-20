@@ -1,11 +1,11 @@
-import { BodyText } from "@/src/components/ui/BodyText";
-import { BrandMark } from "@/src/components/ui/BrandMark";
-import { CardTitle } from "@/src/components/ui/CardTitle";
-import { GlassCard } from "@/src/components/ui/GlassCard";
-import { PillBadge } from "@/src/components/ui/PillBadge";
-import { Section } from "@/src/components/ui/Section";
-import { SectionHeader } from "@/src/components/ui/SectionHeader";
-import { SectionStack } from "@/src/components/ui/SectionStack";
+import { BodyText } from "@/components/ui/BodyText";
+import { BrandMark } from "@/components/ui/BrandMark";
+import { CardTitle } from "@/components/ui/CardTitle";
+import { GlassCard } from "@/components/ui/GlassCard";
+import { PillBadge } from "@/components/ui/PillBadge";
+import { Section } from "@/components/ui/Section";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SectionStack } from "@/components/ui/SectionStack";
 
 const capabilities = [
   {

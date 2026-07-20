@@ -1,40 +1,51 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { LenisProvider, GSAPProvider } from "@/src/providers";
+import { LenisProvider, GSAPProvider } from "@/providers";
 import "./globals.css";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
 
+
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
+
 export const metadata: Metadata = {
   title: "CrisisSync",
-  description: "Real-time disaster relief coordination OS",
+  description:
+    "Real-time disaster relief coordination OS",
 };
+
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col">
-        <LenisProvider>
-          <GSAPProvider>
+
+      <body className="min-h-screen overflow-x-hidden">
+
+        <GSAPProvider>
+          <LenisProvider>
             {children}
-          </GSAPProvider>
-        </LenisProvider>
+          </LenisProvider>
+        </GSAPProvider>
+
       </body>
+
     </html>
   );
 }

@@ -1,7 +1,7 @@
-import { Section } from "@/src/components/ui/Section";
-import { SectionHeader } from "@/src/components/ui/SectionHeader";
-import { SectionStack } from "@/src/components/ui/SectionStack";
-import { StepCard } from "@/src/components/ui/StepCard";
+import { Section } from "@/components/ui/Section";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SectionStack } from "@/components/ui/SectionStack";
+import { StepCard } from "@/components/ui/StepCard";
 
 const steps = [
   {

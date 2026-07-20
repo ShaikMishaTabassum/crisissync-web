@@ -1,4 +1,4 @@
-import { BrandMark } from "@/src/components/ui/BrandMark";
+import { BrandMark } from "@/components/ui/BrandMark";
 
 const footerLinks = {
   Platform: [

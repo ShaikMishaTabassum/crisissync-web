@@ -1,8 +1,8 @@
-import { Button } from "@/src/components/ui/Button";
-import { GlassCard } from "@/src/components/ui/GlassCard";
-import { PillBadge } from "@/src/components/ui/PillBadge";
-import { Section } from "@/src/components/ui/Section";
-import { SectionHeader } from "@/src/components/ui/SectionHeader";
+import { Button } from "@/components/ui/Button";
+import { GlassCard } from "@/components/ui/GlassCard";
+import { PillBadge } from "@/components/ui/PillBadge";
+import { Section } from "@/components/ui/Section";
+import { SectionHeader } from "@/components/ui/SectionHeader";
 
 export function CTA() {
   return (

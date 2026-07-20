@@ -1,10 +1,11 @@
-import { BodyText } from "@/src/components/ui/BodyText";
-import { CardTitle } from "@/src/components/ui/CardTitle";
-import { GlassCard } from "@/src/components/ui/GlassCard";
-import { Section } from "@/src/components/ui/Section";
-import { SectionHeader } from "@/src/components/ui/SectionHeader";
-import { SectionLabel } from "@/src/components/ui/SectionLabel";
-import { SectionStack } from "@/src/components/ui/SectionStack";
+import { BodyText } from "@/components/ui/BodyText";
+import { CardTitle } from "@/components/ui/CardTitle";
+import { GlassCard } from "@/components/ui/GlassCard";
+import { Section } from "@/components/ui/Section";
+import { SectionHeader } from "@/components/ui/SectionHeader";
+import { SectionLabel } from "@/components/ui/SectionLabel";
+import { SectionStack } from "@/components/ui/SectionStack";
+
 
 const features = [
   {
@@ -22,7 +23,7 @@ const features = [
   {
     title: "Multi-Agency Sync",
     description:
-      "NGOs, government units, and private relief orgs operate on synchronized field data without central dependency.",
+      "NGOs, government units, and private relief organizations operate on synchronized field data without central dependency.",
     tag: "Coordination",
   },
   {
@@ -38,35 +39,63 @@ const features = [
     tag: "Field Ops",
   },
   {
-    title: "Encrypted Field Comms",
+    title: "Encrypted Field Communications",
     description:
-      "End-to-end encrypted messaging and status broadcasts across mesh nodes with zero cloud requirement.",
+      "End-to-end encrypted messaging and status broadcasts across mesh nodes with zero cloud dependency.",
     tag: "Security",
   },
 ];
 
+
 export function Features() {
   return (
-    <Section id="features" aria-label="Features" dataSection="features">
+    <Section
+      id="features"
+      aria-label="Features"
+      dataSection="features"
+    >
+
       <SectionStack>
+
         <SectionHeader
           label="Capabilities"
           title="Built for the field. Engineered for failure."
           description="Every capability in CrisisSync is designed around the assumption that normal infrastructure will not survive. The system thrives in exactly those conditions."
         />
 
+
         <div className="grid gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+
           {features.map((feature) => (
+
             <GlassCard key={feature.title}>
+
               <div className="flex flex-col gap-5">
-                <SectionLabel accent>{feature.tag}</SectionLabel>
-                <CardTitle>{feature.title}</CardTitle>
-                <BodyText>{feature.description}</BodyText>
+
+                <SectionLabel accent>
+                  {feature.tag}
+                </SectionLabel>
+
+
+                <CardTitle>
+                  {feature.title}
+                </CardTitle>
+
+
+                <BodyText>
+                  {feature.description}
+                </BodyText>
+
               </div>
+
             </GlassCard>
+
           ))}
+
         </div>
+
       </SectionStack>
+
     </Section>
   );
 }

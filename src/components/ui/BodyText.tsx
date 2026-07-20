@@ -1,20 +1,10 @@
-import type { ReactNode } from "react";
-
-type BodyTextProps = {
-  children: ReactNode;
-  className?: string;
-  muted?: boolean;
-};
-
 export function BodyText({
   children,
-  className = "",
-  muted = true,
-}: BodyTextProps) {
-  const color = muted ? "text-text-muted" : "text-white";
-
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <p className={`text-sm leading-relaxed sm:text-base ${color} ${className}`}>
+    <p className="text-sm leading-7 text-neutral-400">
       {children}
     </p>
   );
