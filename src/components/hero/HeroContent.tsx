@@ -2,7 +2,6 @@
 
 import { BrandMark } from "@/components/ui/BrandMark";
 import { PillBadge } from "@/components/ui/PillBadge";
-import { Globe } from "@/components/ui/Globe";
 
 export function HeroContent() {
   return (
@@ -44,12 +43,6 @@ export function HeroContent() {
         >
           <PillBadge label="MAIN BOOT SEQUENCE" />
           <PillBadge label="INFRASTRUCTURE ENABLED" />
-        </div>
-
-
-        {/* 3D CrisisSync Globe */}
-        <div className="mt-10 w-full max-w-xl">
-          <Globe />
         </div>
 
 
