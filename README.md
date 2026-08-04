@@ -1,6 +1,6 @@
 #  CrisisSync
 
-> **AI-Powered Offline Disaster Response Platform**
+> **"An AI-Based Intelligent Disaster Response Platform with Real-Time Emergency Prioritization and Resource Coordination.**
 >
 > **Building the world's most resilient emergency coordination system.**
 
