@@ -1,13 +1,15 @@
-"use client";
-
-import Sphere from "./objects/Sphere";
+﻿"use client";
+import Earth from "./objects/Earth";
+import Clouds from "./objects/Clouds";
+import Atmosphere from "./objects/Atmosphere";
 import Lighting from "./lights/Lighting";
-
 export default function Experience() {
   return (
     <>
       <Lighting />
-      <Sphere />
+      <Earth />
+      <Clouds />
+      <Atmosphere />
     </>
   );
 }

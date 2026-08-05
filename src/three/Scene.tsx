@@ -1,23 +1,20 @@
-"use client";
-
+﻿"use client";
 import { Canvas } from "@react-three/fiber";
+import { Suspense } from "react";
 import Experience from "./Experience";
-
 export default function Scene() {
   return (
-    <div className="w-full h-full">
-      <Canvas
-        style={{
-          width: "100%",
-          height: "100%",
-        }}
-        camera={{
-          position: [0, 0, 5],
-          fov: 45,
-        }}
-      >
+    <Canvas
+      className="!absolute inset-0"
+      camera={{
+        position: [0, 0, 5.5],
+        fov: 40,
+      }}
+      gl={{ alpha: true }}
+    >
+      <Suspense fallback={null}>
         <Experience />
-      </Canvas>
-    </div>
+      </Suspense>
+    </Canvas>
   );
 }
