@@ -1,0 +1,31 @@
+﻿# Python
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.class
+
+# FastAPI
+.pytest_cache/
+.mypy_cache/
+
+# Database
+*.db
+*.sqlite3
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
